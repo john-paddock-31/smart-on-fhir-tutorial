@@ -65,6 +65,7 @@
           p.hdl = getQuantityValueAndUnit(hdl[0]);
           p.ldl = getQuantityValueAndUnit(ldl[0]);
           p.temp = getQuantityValueAndUnit(temp[0]);
+          console.log (p)
           ret.resolve(p);
         });
       } else {
