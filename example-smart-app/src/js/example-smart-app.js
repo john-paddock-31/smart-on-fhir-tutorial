@@ -133,7 +133,7 @@
     $('#diastolicbp').html(p.diastolicbp);
     $('#ldl').html(p.ldl);
     $('#hdl').html(p.hdl);
-    $('#temp').html(p.temp);
+    $('.temp').html(p.temp);
   };
 
 })(window);
